@@ -1,0 +1,2 @@
+# dropzona-analiz
+Public
